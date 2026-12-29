@@ -1,0 +1,52 @@
+{
+  "name": "matura-math-kit",
+  "version": "0.1.0",
+  "description": "TypeScript library toolkit for indexing, parsing, and slicing Polish matura math (basic level) PDFs into quiz-ready JSON and images.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./sources.json": "./sources.json"
+  },
+  "bin": {
+    "matura-math-kit": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "sources.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "cli": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.78",
+    "pdfjs-dist": "^5.4.149"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "matura",
+    "matematyka",
+    "cke",
+    "pdf",
+    "math",
+    "parser",
+    "typescript"
+  ],
+  "license": "MIT"
+}
